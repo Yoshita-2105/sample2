@@ -60,12 +60,12 @@ Let $\vec{A}(5,1)$, $\vec{B}(-2,-3)$, $\vec{C}(8,2m)$.
 \\
 Using the collinearity $\brak{rank}$ test, form the matrix with difference vectors:
 \begin{align*}
-    (\vec{B}-\vec{A} \quad \vec{C}-\vec{A}) &= \begin{pmatrix} -2-5 & 8-5 \\ -3-1 & 2m-1 \end{pmatrix} \\
-    &= \begin{pmatrix} -7 & 3 \\ -4 & 2m-1 \end{pmatrix}.
+    (\vec{B}-\vec{A} \quad \vec{C}-\vec{A}) &= \myvec{-2-5 & 8-5 \\ -3-1 & 2m-1} \\
+    &= \myvec{-7 & 3 \\ -4 & 2m-1}.
 \end{align*}
 The three points are collinear$\iff$this matrix has rank 1 $\brak{its\ rows\ are\ linearly\ dependent}$.\\
 \begin{center}
- $R_2 \leftarrow 7R_2 - 4R_1 \implies \begin{pmatrix} -7 & 3 \\ 0 & 14m-19 \end{pmatrix}.$
+ $R_2 \leftarrow 7R_2 - 4R_1 \implies  \myvec{-7 & 3 \\ 0 & 14m-19}.$
  \end{center}
 
 For rank $1$, the second row must be zero:
@@ -81,7 +81,4 @@ See Fig. 0 ,
 \label{fig:Fig.1}
 \end{figure}
 \end{document}
-
-
-
 
